@@ -1,0 +1,23 @@
+@use "./variables" as *;
+
+@keyframes shimmer {
+  0% {
+    background-position: -30rem 0;
+  }
+
+  100% {
+    background-position: 30rem 0;
+  }
+}
+
+.skeleton-shimmer {
+  background: $color-skeleton-base;
+  background-image: linear-gradient(to right,
+      $color-skeleton-base 0%,
+      $color-skeleton-shimmer 20%,
+      $color-skeleton-base 40%,
+      $color-skeleton-base 100%);
+  background-repeat: no-repeat;
+  background-size: 50rem 100%;
+  animation: shimmer 1.5s linear infinite forwards;
+}
